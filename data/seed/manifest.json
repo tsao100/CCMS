@@ -1,0 +1,146 @@
+[
+ {
+  "idx": 0,
+  "sheet": "10810 BOQ",
+  "file": "00.json",
+  "rows": 288,
+  "last_row": 290,
+  "max_col": 65,
+  "hdr_rows": 2
+ },
+ {
+  "idx": 1,
+  "sheet": "發包控管表10810",
+  "file": "01.json",
+  "rows": 3609,
+  "last_row": 3689,
+  "max_col": 440,
+  "hdr_rows": 2
+ },
+ {
+  "idx": 2,
+  "sheet": "10810目錄",
+  "file": "02.json",
+  "rows": 3076,
+  "last_row": 3076,
+  "max_col": 45,
+  "hdr_rows": 2
+ },
+ {
+  "idx": 3,
+  "sheet": "合約",
+  "file": "03.json",
+  "rows": 133,
+  "last_row": 134,
+  "max_col": 45,
+  "hdr_rows": 2
+ },
+ {
+  "idx": 4,
+  "sheet": "薪資",
+  "file": "04.json",
+  "rows": 97,
+  "last_row": 98,
+  "max_col": 73,
+  "hdr_rows": 1
+ },
+ {
+  "idx": 5,
+  "sheet": "收入",
+  "file": "05.json",
+  "rows": 16,
+  "last_row": 18,
+  "max_col": 30,
+  "hdr_rows": 2
+ },
+ {
+  "idx": 6,
+  "sheet": "SUMITOMO",
+  "file": "06.json",
+  "rows": 10,
+  "last_row": 10,
+  "max_col": 57,
+  "hdr_rows": 2
+ },
+ {
+  "idx": 7,
+  "sheet": "ALUSINGEN",
+  "file": "07.json",
+  "rows": 55,
+  "last_row": 55,
+  "max_col": 57,
+  "hdr_rows": 2
+ },
+ {
+  "idx": 8,
+  "sheet": "株洲",
+  "file": "08.json",
+  "rows": 22,
+  "last_row": 23,
+  "max_col": 57,
+  "hdr_rows": 2
+ },
+ {
+  "idx": 9,
+  "sheet": "智得嘉禾",
+  "file": "09.json",
+  "rows": 58,
+  "last_row": 62,
+  "max_col": 84,
+  "hdr_rows": 2
+ },
+ {
+  "idx": 10,
+  "sheet": "KLOSE",
+  "file": "10.json",
+  "rows": 15,
+  "last_row": 15,
+  "max_col": 57,
+  "hdr_rows": 2
+ },
+ {
+  "idx": 11,
+  "sheet": "富適扣",
+  "file": "11.json",
+  "rows": 12,
+  "last_row": 12,
+  "max_col": 57,
+  "hdr_rows": 2
+ },
+ {
+  "idx": 12,
+  "sheet": "中鐵山橋",
+  "file": "12.json",
+  "rows": 20,
+  "last_row": 20,
+  "max_col": 57,
+  "hdr_rows": 2
+ },
+ {
+  "idx": 13,
+  "sheet": "THERMIT",
+  "file": "13.json",
+  "rows": 42,
+  "last_row": 46,
+  "max_col": 57,
+  "hdr_rows": 2
+ },
+ {
+  "idx": 14,
+  "sheet": "GEISMAR",
+  "file": "14.json",
+  "rows": 18,
+  "last_row": 20,
+  "max_col": 57,
+  "hdr_rows": 2
+ },
+ {
+  "idx": 15,
+  "sheet": "金桂華",
+  "file": "15.json",
+  "rows": 22,
+  "last_row": 25,
+  "max_col": 57,
+  "hdr_rows": 2
+ }
+]
